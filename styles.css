@@ -1,0 +1,189 @@
+/* =========================
+   CSS RESET
+========================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 16px;
+  width: 100%;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  background-color: #fbf3ed;
+  color: #d96037;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 16px;
+}
+
+.header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 16px;
+  font-weight: 500;
+}
+
+.header nav img{
+  width: 39px;
+  height: auto;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main {
+  flex: 1; 
+  background-color: #fbf3ed;
+  text-align: center;
+}
+
+.main .inf{
+  max-width: 558px; 
+  text-align: justify;
+  font-size: 20.5px;
+}
+
+.main .row {
+  display: flex;
+  align-items: center;    
+  justify-content: center;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.main .row img {
+  width: 36px;
+  height: auto;  
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-right: 10px;
+}
+
+.author-name {
+  font-size: 13px; 
+  background: #D96037;
+  background: linear-gradient(180deg,rgba(217, 96, 55, 1) 0%, rgba(187, 83, 67, 1) 50%, rgba(130, 56, 99, 1) 100%);
+  color: transparent;
+  background-clip: text;
+}
+
+.author-date {
+  font-size: 9px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background-color: #fbf3ed;
+  color: #222;
+}
+
+.footer .container {
+  padding: 20px 16px;
+}
+
+.footer-row {
+  display: flex;
+  align-items: center;          
+  justify-content: space-between; 
+  position: relative;           
+}
+
+.footer span img {
+  width: 37px;
+  height: auto;
+  margin-right: 14px;
+}
+
+/* =========================
+   Img
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px; 
+  height: auto;
+}
+
+.images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    
+  gap: 20px;              
+}
+
+.images .Banner {
+  width: 558px;
+  height: auto;
+}
+
+.images .LineSeparator {
+  width: 35px;
+  height: auto;  
+}
+
+/* =========================
+   Links
+========================= */
+
+.orange-link{
+  color:#d96037;
+}
+
+.black-link{
+  color:#222;
+}
