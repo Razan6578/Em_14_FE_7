@@ -176,6 +176,12 @@ body {
   height: auto;  
 }
 
+.back-to-top {
+  align-self: flex-end; 
+  margin-top: -50px;
+  width: 110px;
+  height: auto;
+}
 /* =========================
    Links
 ========================= */
